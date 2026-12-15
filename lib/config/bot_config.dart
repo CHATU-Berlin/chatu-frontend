@@ -28,8 +28,8 @@ final Map<String, BotConfig> botConfigs = {
     color: colors.tu_purple,
     icon: Icons.volunteer_activism_outlined,
   ),
-  'mts': BotConfig(
-    id: 'mts',
+  'moses': BotConfig(
+    id: 'moses',
     displayName: 'Moses',
     color: colors.tu_red,
     icon: Icons.psychology,
@@ -60,6 +60,7 @@ final BotConfig defaultBotConfig = BotConfig(
 /// Look up the [BotConfig] for a given owner string, falling back to
 /// [defaultBotConfig] if the owner is not recognized.
 BotConfig getBotConfig(String owner) {
-  final botId = owner == 'moses' ? 'mts' : owner;
+  // Existing local conversations can carry the previous owner ID.
+  final botId = owner == 'mts' ? 'moses' : owner;
   return botConfigs[botId] ?? defaultBotConfig;
 }
