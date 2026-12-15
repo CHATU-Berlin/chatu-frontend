@@ -1,0 +1,6 @@
+baseURL: '/'
+languageCode: 'en-us'
+title: 'Chatu'
+theme: 'hugo-book'
+params:
+  BookTheme: "auto"
